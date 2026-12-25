@@ -1,0 +1,89 @@
+<section id="view-settings" class="view-panel">
+  <div class="card">
+    <div class="card-header">
+      <h2>Application Settings &amp; OCR Preferences</h2>
+      <button class="btn btn-primary btn-sm" id="btn-save-settings">Save Settings</button>
+    </div>
+    <div class="card-body">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="set-export-dir">Fallback Export Folder (Leave blank to export next to uploaded PDF)</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" id="set-export-dir" class="form-control" style="flex:1;" placeholder="Same folder as uploaded PDF (Default)" />
+            <button type="button" class="btn btn-secondary" id="btn-browse-default-dir">Browse</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="set-default-template">Default Excel Template</label>
+          <select id="set-default-template" class="form-control">
+            <option value="bank_specific">Bank-Specific Template</option>
+            <option value="universal">Universal Standardized Template</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="set-ocr-dpi">OCR Render Resolution (DPI)</label>
+          <select id="set-ocr-dpi" class="form-control">
+            <option value="200">200 DPI (Faster)</option>
+            <option value="300">300 DPI (Recommended)</option>
+            <option value="400">400 DPI (High Accuracy for Small Print)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="set-ocr-lang">Tesseract OCR Language</label>
+          <input type="text" id="set-ocr-lang" class="form-control" value="eng" />
+        </div>
+
+        <div class="form-group">
+          <label for="set-tesseract-cmd">Custom Tesseract Binary Path (Optional)</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" id="set-tesseract-cmd" class="form-control" style="flex:1;" placeholder="Auto-detected if blank" />
+            <button type="button" class="btn btn-secondary" id="btn-test-tesseract">Test OCR</button>
+          </div>
+          <small id="tesseract-status-text" style="color: var(--text-muted); font-size: 12px;"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="set-theme">Application Theme</label>
+          <select id="set-theme" class="form-control">
+            <option value="light">Clean Light (Default)</option>
+            <option value="slate">Soft Slate</option>
+          </select>
+        </div>
+      </div>
+
+      <hr style="border:none; border-top:1px solid var(--border-color); margin: 20px 0;" />
+
+      <div style="display:flex; flex-direction: column; gap: 10px; margin-bottom: 20px;">
+        <label class="checkbox-row">
+          <input type="checkbox" id="set-deskew" checked />
+          <span>Enable automatic OpenCV deskewing for scanned PDFs</span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="set-denoise" checked />
+          <span>Enable noise removal filtering prior to OCR</span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="set-contrast" checked />
+          <span>Enable CLAHE contrast enhancement for faint scans</span>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="set-auto-cleanup" checked />
+          <span>Automatically delete temporary processing files after conversion</span>
+        </label>
+      </div>
+
+      <div class="toolbar" style="margin-bottom: 0; padding-top: 14px; border-top: 1px solid var(--border-color);">
+        <span style="font-size: 12.5px; color: var(--text-muted);">
+          Privacy &amp; Maintenance: All processing runs locally offline.
+        </span>
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-secondary" id="btn-clear-temp">Clear Temp Files</button>
+          <button type="button" class="btn btn-danger-outline" id="btn-clear-history">Clear Conversion History</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

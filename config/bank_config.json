@@ -1,0 +1,1102 @@
+{
+  "universal_columns": [
+    {
+      "key": "transaction_date",
+      "label": "Transaction Date",
+      "type": "date"
+    },
+    {
+      "key": "value_date",
+      "label": "Value Date",
+      "type": "date"
+    },
+    {
+      "key": "narration",
+      "label": "Narration",
+      "type": "text"
+    },
+    {
+      "key": "reference_number",
+      "label": "Reference Number",
+      "type": "text"
+    },
+    {
+      "key": "branch_code",
+      "label": "Branch Code",
+      "type": "text"
+    },
+    {
+      "key": "debit",
+      "label": "Debit",
+      "type": "currency"
+    },
+    {
+      "key": "credit",
+      "label": "Credit",
+      "type": "currency"
+    },
+    {
+      "key": "balance",
+      "label": "Balance",
+      "type": "currency"
+    }
+  ],
+  "banks": {
+    "HDFC": {
+      "display_name": "HDFC Bank",
+      "short_name": "HDFC",
+      "ifsc_prefix": "HDFC",
+      "keywords": [
+        "HDFC BANK",
+        "HDFC BANK LIMITED",
+        "HDFC BANK LTD",
+        "HOUSING DEVELOPMENT FINANCE CORPORATION"
+      ],
+      "regex_patterns": [
+        "HDFC\\s*BANK",
+        "HDFC0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "date": "transaction_date",
+        "narration": "narration",
+        "chq./ref.no.": "reference_number",
+        "chq/ref no": "reference_number",
+        "value dt": "value_date",
+        "withdrawal amt.": "debit",
+        "deposit amt.": "credit",
+        "closing balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Narration",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq./Ref.No.",
+          "type": "text"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Dt",
+          "type": "date"
+        },
+        {
+          "key": "debit",
+          "label": "Withdrawal Amt.",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Deposit Amt.",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Closing Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "SBI": {
+      "display_name": "State Bank of India (SBI)",
+      "short_name": "SBI",
+      "ifsc_prefix": "SBIN",
+      "keywords": [
+        "STATE BANK OF INDIA",
+        "ONLINESBI",
+        "SBI"
+      ],
+      "regex_patterns": [
+        "STATE\\s+BANK\\s+OF\\s+INDIA",
+        "SBIN0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "txn date": "transaction_date",
+        "date": "transaction_date",
+        "value date": "value_date",
+        "description": "narration",
+        "narration": "narration",
+        "ref no./cheque no.": "reference_number",
+        "ref/cheque no.": "reference_number",
+        "branch code": "branch_code",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Narration",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Ref/Cheque No.",
+          "type": "text"
+        },
+        {
+          "key": "branch_code",
+          "label": "Branch Code",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "PNB": {
+      "display_name": "Punjab National Bank (PNB)",
+      "short_name": "PNB",
+      "ifsc_prefix": "PUNB",
+      "keywords": [
+        "PUNJAB NATIONAL BANK",
+        "PNB ONE"
+      ],
+      "regex_patterns": [
+        "PUNJAB\\s+NATIONAL\\s+BANK",
+        "PUNB0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "transaction date": "transaction_date",
+        "date": "transaction_date",
+        "narration": "narration",
+        "particulars": "narration",
+        "cheque/reference no.": "reference_number",
+        "cheque no": "reference_number",
+        "withdrawal(dr)": "debit",
+        "debit": "debit",
+        "deposit(cr)": "credit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Narration",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Cheque/Reference No.",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "ICICI": {
+      "display_name": "ICICI Bank",
+      "short_name": "ICICI",
+      "ifsc_prefix": "ICIC",
+      "keywords": [
+        "ICICI BANK",
+        "ICICI BANK LIMITED"
+      ],
+      "regex_patterns": [
+        "ICICI\\s*BANK",
+        "ICIC0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "s no.": "serial_no",
+        "value date": "value_date",
+        "transaction date": "transaction_date",
+        "cheque number": "reference_number",
+        "transaction remarks": "narration",
+        "withdrawal amount (inr)": "debit",
+        "deposit amount (inr)": "credit",
+        "balance (inr)": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Transaction Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "reference_number",
+          "label": "Cheque Number",
+          "type": "text"
+        },
+        {
+          "key": "narration",
+          "label": "Transaction Remarks",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Withdrawal Amount",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Deposit Amount",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "AXIS": {
+      "display_name": "Axis Bank",
+      "short_name": "AXIS",
+      "ifsc_prefix": "UTIB",
+      "keywords": [
+        "AXIS BANK",
+        "AXIS BANK LTD",
+        "AXIS BANK LIMITED"
+      ],
+      "regex_patterns": [
+        "AXIS\\s*BANK",
+        "UTIB0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "tran date": "transaction_date",
+        "value date": "value_date",
+        "chq no": "reference_number",
+        "particulars": "narration",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance",
+        "init. br": "branch_code"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Tran Date",
+          "type": "date"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq No",
+          "type": "text"
+        },
+        {
+          "key": "narration",
+          "label": "Particulars",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        },
+        {
+          "key": "branch_code",
+          "label": "Init. Br",
+          "type": "text"
+        }
+      ]
+    },
+    "BOB": {
+      "display_name": "Bank of Baroda",
+      "short_name": "BOB",
+      "ifsc_prefix": "BARB",
+      "keywords": [
+        "BANK OF BARODA",
+        "BOB WORLD",
+        "BANKOFBARODA"
+      ],
+      "regex_patterns": [
+        "BANK\\s+OF\\s+BARODA",
+        "bankofbaroda\\.co\\.in",
+        "BARB0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "tran date": "transaction_date",
+        "value date": "value_date",
+        "narration": "narration",
+        "chq.no.": "reference_number",
+        "withdrawal": "debit",
+        "deposit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Tran Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Narration",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq.No.",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Withdrawal",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Deposit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "AU": {
+      "display_name": "AU Small Finance Bank",
+      "short_name": "AU",
+      "ifsc_prefix": "AUBL",
+      "keywords": [
+        "AU SMALL FINANCE BANK",
+        "AU BANK"
+      ],
+      "regex_patterns": [
+        "AU\\s+SMALL\\s+FINANCE\\s+BANK",
+        "AUBL0\\d{6}"
+      ],
+      "header_aliases": {
+        "date": "transaction_date",
+        "value date": "value_date",
+        "description": "narration",
+        "narration": "narration",
+        "chq./ref. no.": "reference_number",
+        "debit(inr)": "debit",
+        "credit(inr)": "credit",
+        "balance(inr)": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Description",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq./Ref. No.",
+          "type": "text"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "debit",
+          "label": "Debit (INR)",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit (INR)",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance (INR)",
+          "type": "currency"
+        }
+      ]
+    },
+    "KOTAK": {
+      "display_name": "Kotak Mahindra Bank",
+      "short_name": "KOTAK",
+      "ifsc_prefix": "KKBK",
+      "keywords": [
+        "KOTAK MAHINDRA BANK",
+        "KOTAK BANK"
+      ],
+      "regex_patterns": [
+        "KOTAK\\s+MAHINDRA\\s+BANK",
+        "KKBK0\\d{6}"
+      ],
+      "header_aliases": {
+        "date": "transaction_date",
+        "narration": "narration",
+        "chq / ref no.": "reference_number",
+        "withdrawal (dr)": "debit",
+        "deposit (cr)": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Narration",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq / Ref No.",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Withdrawal (Dr)",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Deposit (Cr)",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "UNION": {
+      "display_name": "Union Bank of India",
+      "short_name": "UNION",
+      "ifsc_prefix": "UBIN",
+      "keywords": [
+        "UNION BANK OF INDIA",
+        "UNION BANK"
+      ],
+      "regex_patterns": [
+        "UNION\\s+BANK\\s+OF\\s+INDIA",
+        "UBIN0\\d{6}"
+      ],
+      "header_aliases": {
+        "date": "transaction_date",
+        "particulars": "narration",
+        "chq.no": "reference_number",
+        "tran id": "transaction_id",
+        "withdrawals": "debit",
+        "deposits": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Particulars",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq/Ref No",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Withdrawals",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Deposits",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "YES": {
+      "display_name": "Yes Bank",
+      "short_name": "YES",
+      "ifsc_prefix": "YESB",
+      "keywords": [
+        "YES BANK",
+        "YES BANK LIMITED"
+      ],
+      "regex_patterns": [
+        "YES\\s*BANK",
+        "YESB0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "txn date": "transaction_date",
+        "value date": "value_date",
+        "description": "narration",
+        "reference no": "reference_number",
+        "withdrawals": "debit",
+        "deposits": "credit",
+        "running balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Txn Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Description",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Reference No",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Withdrawals",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Deposits",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Running Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "BOI": {
+      "display_name": "Bank of India",
+      "short_name": "BOI",
+      "ifsc_prefix": "BKID",
+      "keywords": [
+        "BANK OF INDIA",
+        "STARCONNECT"
+      ],
+      "regex_patterns": [
+        "BANK\\s+OF\\s+INDIA",
+        "BKID0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "txn date": "transaction_date",
+        "particulars": "narration",
+        "chq.no.": "reference_number",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Txn Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Particulars",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq.No.",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "INDIAN": {
+      "display_name": "Indian Bank",
+      "short_name": "INDIAN",
+      "ifsc_prefix": "IDIB",
+      "keywords": [
+        "INDIAN BANK",
+        "ALLAHABAD BANK",
+        "INDPAY"
+      ],
+      "regex_patterns": [
+        "INDIAN\\s+BANK",
+        "IDIB0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "txn date": "transaction_date",
+        "value date": "value_date",
+        "description": "narration",
+        "ref no": "reference_number",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Txn Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Description",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Ref No",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "CBI": {
+      "display_name": "Central Bank of India",
+      "short_name": "CBI",
+      "ifsc_prefix": "CBIN",
+      "keywords": [
+        "CENTRAL BANK OF INDIA"
+      ],
+      "regex_patterns": [
+        "CENTRAL\\s+BANK\\s+OF\\s+INDIA",
+        "CBIN0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "post date": "transaction_date",
+        "value date": "value_date",
+        "details": "narration",
+        "chq.no": "reference_number",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Post Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Details",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq.No",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "BANDHAN": {
+      "display_name": "Bandhan Bank",
+      "short_name": "BANDHAN",
+      "ifsc_prefix": "BDBL",
+      "keywords": [
+        "BANDHAN BANK"
+      ],
+      "regex_patterns": [
+        "BANDHAN\\s*BANK",
+        "BDBL0[A-Z0-9]{6}"
+      ],
+      "header_aliases": {
+        "transaction date": "transaction_date",
+        "value date": "value_date",
+        "description": "narration",
+        "cheque/ref no": "reference_number",
+        "amount": "amount",
+        "dr/cr": "txn_type",
+        "dr / cr": "txn_type",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Transaction Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Description",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Cheque/Ref No",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "BGGB": {
+      "display_name": "Baroda Gujarat Gramin Bank",
+      "short_name": "BGGB",
+      "ifsc_prefix": "BARB0BGGB",
+      "keywords": [
+        "BARODA GUJARAT GRAMIN BANK",
+        "GUJARAT GRAMIN BANK",
+        "BGGB"
+      ],
+      "regex_patterns": [
+        "BARODA\\s+GUJARAT\\s+GRAMIN\\s+BANK",
+        "BARB0BGGB[A-Z0-9]{2}",
+        "\\bBGGB\\b"
+      ],
+      "header_aliases": {
+        "tran date": "transaction_date",
+        "transaction date": "transaction_date",
+        "value date": "value_date",
+        "particulars": "narration",
+        "narration": "narration",
+        "cheque/reference no.": "reference_number",
+        "chq.no.": "reference_number",
+        "withdrawal(dr)": "debit",
+        "deposit(cr)": "credit",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Transaction Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Particulars",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Cheque/Reference No.",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "BHUJ_MCB": {
+      "display_name": "Bhuj Mercantile Co-operative Bank",
+      "short_name": "BHUJ MCB",
+      "ifsc_prefix": "HDFC0CBMCB",
+      "keywords": [
+        "BHUJ MERCANTILE CO-OPERATIVE BANK",
+        "BHUJ MERCANTILE CO-OP",
+        "BHUJ MERCANTILE"
+      ],
+      "regex_patterns": [
+        "BHUJ\\s+MERCANTILE",
+        "HDFC0CBMCB[A-Z0-9]"
+      ],
+      "header_aliases": {
+        "tran date": "transaction_date",
+        "date": "transaction_date",
+        "particulars": "narration",
+        "chq no": "reference_number",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Particulars",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Chq No",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "RAJKOT_DCCB": {
+      "display_name": "Shri Rajkot District Co-Op. Bank Ltd.",
+      "short_name": "RAJKOT DCCB",
+      "ifsc_prefix": "GSCB0RJT",
+      "keywords": [
+        "SHRI RAJKOT DISTRICT CO-OP",
+        "SHRI RAJKOT DIST COOP",
+        "RAJKOT DISTRICT CO-OP",
+        "RAJKOT DIST COOP"
+      ],
+      "regex_patterns": [
+        "SHRI\\s+RAJKOT\\s+DIST(?:RICT)?\\s+CO-?OP",
+        "GSCB0RJT[A-Z0-9]{3}"
+      ],
+      "header_aliases": {
+        "post date": "transaction_date",
+        "value date": "value_date",
+        "narration": "narration",
+        "cheque details": "reference_number",
+        "debit": "debit",
+        "credit": "credit",
+        "balance": "balance"
+      },
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Post Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Narration",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Cheque Details",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    },
+    "GENERIC": {
+      "display_name": "Unknown / Generic Bank",
+      "short_name": "GENERIC",
+      "ifsc_prefix": "",
+      "keywords": [],
+      "regex_patterns": [],
+      "header_aliases": {},
+      "excel_template": [
+        {
+          "key": "transaction_date",
+          "label": "Transaction Date",
+          "type": "date"
+        },
+        {
+          "key": "value_date",
+          "label": "Value Date",
+          "type": "date"
+        },
+        {
+          "key": "narration",
+          "label": "Narration",
+          "type": "text"
+        },
+        {
+          "key": "reference_number",
+          "label": "Reference Number",
+          "type": "text"
+        },
+        {
+          "key": "branch_code",
+          "label": "Branch Code",
+          "type": "text"
+        },
+        {
+          "key": "debit",
+          "label": "Debit",
+          "type": "currency"
+        },
+        {
+          "key": "credit",
+          "label": "Credit",
+          "type": "currency"
+        },
+        {
+          "key": "balance",
+          "label": "Balance",
+          "type": "currency"
+        }
+      ]
+    }
+  }
+}

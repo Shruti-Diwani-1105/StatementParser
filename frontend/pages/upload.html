@@ -1,0 +1,66 @@
+<section id="view-upload" class="view-panel">
+  <div class="card" id="upload-card">
+    <div class="card-header">
+      <h2>Upload Bank Statement PDFs</h2>
+      <span class="badge badge-neutral">100% Local Offline Processing</span>
+    </div>
+    <div class="card-body">
+      <div class="dropzone" id="pdf-dropzone">
+        <svg class="dropzone-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline points="17 8 12 3 7 8" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="12" y1="3" x2="12" y2="15" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3 style="font-size: 16px; margin-bottom: 6px;">Drag &amp; Drop Bank Statement PDFs Here</h3>
+        <p style="color: var(--text-muted); font-size: 13px; margin-bottom: 16px;">
+          Supports digital, scanned, and hybrid multi-page PDFs from any bank.
+        </p>
+        <button type="button" class="btn btn-primary" id="btn-browse-pdfs">Browse PDF Files</button>
+        <input type="file" id="hidden-file-input" accept=".pdf,application/pdf" multiple style="display: none;" />
+      </div>
+
+      <div class="file-list" id="upload-file-list"></div>
+
+      <div class="toolbar" style="margin-top: 20px; margin-bottom: 0;">
+        <span style="font-size: 12.5px; color: var(--text-muted);" id="upload-queue-summary">
+          No files selected.
+        </span>
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-secondary" id="btn-clear-queue" disabled>Clear List</button>
+          <button type="button" class="btn btn-success" id="btn-start-conversion" disabled>Start Conversion</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Processing Screen -->
+  <div class="card" id="processing-card" style="display: none;">
+    <div class="card-header">
+      <h2>Processing Statements</h2>
+      <span class="badge badge-info" id="proc-percent-badge">0%</span>
+    </div>
+    <div class="card-body">
+      <div class="summary-strip">
+        <div>File: <strong id="proc-file-name">—</strong></div>
+        <div>Stage: <strong id="proc-stage-label">Initializing...</strong></div>
+        <div>Pages Processed: <strong id="proc-pages">0 / 0</strong></div>
+        <div>Transactions Extracted: <strong id="proc-txns">0</strong></div>
+      </div>
+
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="proc-progress-bar"></div>
+      </div>
+
+      <div class="stage-list" id="proc-stages-grid">
+        <div class="stage-item" data-stage="1">1. Reading PDF</div>
+        <div class="stage-item" data-stage="2">2. Detecting PDF type</div>
+        <div class="stage-item" data-stage="3">3. Detecting bank</div>
+        <div class="stage-item" data-stage="4">4. Detecting statement structure</div>
+        <div class="stage-item" data-stage="5">5. Extracting transactions</div>
+        <div class="stage-item" data-stage="6">6. Combining multiline narration</div>
+        <div class="stage-item" data-stage="7">7. Validating transaction data</div>
+        <div class="stage-item" data-stage="8">8. Generating Excel preview</div>
+      </div>
+    </div>
+  </div>
+</section>

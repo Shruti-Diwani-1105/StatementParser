@@ -1,0 +1,54 @@
+<section id="view-export" class="view-panel">
+  <div class="card">
+    <div class="card-header">
+      <h2>Export to Standardized Excel (.xlsx)</h2>
+    </div>
+    <div class="card-body">
+      <div class="form-grid" style="margin-bottom: 20px;">
+        <div class="form-group">
+          <label for="export-job-select">Statement to Export</label>
+          <select id="export-job-select" class="form-control"></select>
+        </div>
+
+        <div class="form-group">
+          <label for="export-template-mode">Excel Output Template</label>
+          <select id="export-template-mode" class="form-control">
+            <option value="bank_specific">Bank-Specific Template (Recommended)</option>
+            <option value="universal">Universal Standardized Template</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="export-folder-input">Output Folder (Defaults to Uploaded PDF Folder)</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" id="export-folder-input" class="form-control" style="flex:1;" placeholder="Same folder as uploaded PDF" />
+            <button type="button" class="btn btn-secondary" id="btn-choose-export-folder">Browse</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="export-filename-input">Custom File Name (Optional)</label>
+          <input type="text" id="export-filename-input" class="form-control" placeholder="Leave blank for automatic naming" />
+        </div>
+      </div>
+
+      <div class="form-group" style="margin-bottom: 20px;">
+        <label>Columns to Include in Excel Output (Uncheck to remove unwanted columns)</label>
+        <div class="column-toggles" id="export-column-checkboxes"></div>
+      </div>
+
+      <div class="toolbar" style="margin-bottom: 0;">
+        <div class="toolbar-group">
+          <button type="button" class="btn btn-success" id="btn-export-single">Export Selected Statement</button>
+          <button type="button" class="btn btn-primary" id="btn-export-all-multi">Export All as Multi-Sheet Workbook</button>
+        </div>
+        <div class="toolbar-group" id="export-post-actions" style="display: none;">
+          <button type="button" class="btn btn-secondary" id="btn-open-excel-file">Open Excel File</button>
+          <button type="button" class="btn btn-secondary" id="btn-open-output-folder">Open Output Folder</button>
+        </div>
+      </div>
+
+      <div id="export-result-banner" class="summary-strip" style="display: none; margin-top: 18px; background: var(--success-soft); color: var(--success);"></div>
+    </div>
+  </div>
+</section>

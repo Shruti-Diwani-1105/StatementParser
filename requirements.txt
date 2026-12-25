@@ -1,0 +1,19 @@
+# Core PDF and OCR dependencies
+PyMuPDF>=1.24.0,<2.0.0
+pdfplumber>=0.11.0
+pytesseract>=0.3.10
+opencv-python-headless>=4.9.0
+Pillow>=10.3.0
+
+# Data & Excel processing
+pandas>=2.2.0
+openpyxl>=3.1.2
+numpy>=1.26.0
+
+# Desktop GUI
+pywebview>=5.0.0
+
+# Packaging & Testing
+pyinstaller>=6.6.0
+pytest>=8.0.0
+reportlab>=4.1.0

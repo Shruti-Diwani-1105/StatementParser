@@ -1,0 +1,70 @@
+<section id="view-preview" class="view-panel">
+  <div class="card">
+    <div class="card-header">
+      <div class="toolbar-group">
+        <h2>Preview &amp; Edit Transactions</h2>
+        <select id="preview-job-select" class="form-control" style="min-width: 220px;"></select>
+      </div>
+      <div class="toolbar-group">
+        <button class="btn btn-secondary btn-sm" id="btn-save-edits">Save Edits &amp; Re-Validate</button>
+        <button class="btn btn-primary btn-sm" id="btn-go-export">Export to Excel →</button>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="summary-strip" id="preview-meta-strip">
+        <div>Bank: <strong id="prev-bank-name">—</strong></div>
+        <div>
+          Override Bank:
+          <select id="prev-bank-override" class="form-control" style="display:inline-block; padding:3px 8px; margin-left:4px;"></select>
+        </div>
+        <div>Bank Conf: <strong id="prev-bank-conf">—</strong></div>
+        <div>Extract Conf: <strong id="prev-ext-conf">—</strong></div>
+        <div>PDF Type: <strong id="prev-pdf-type">—</strong></div>
+        <div>Total Debit: <strong id="prev-total-debit" style="color: var(--danger);">0.00</strong></div>
+        <div>Total Credit: <strong id="prev-total-credit" style="color: var(--success);">0.00</strong></div>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <input type="text" id="prev-search" class="form-control" placeholder="Search narration, ref no, date..." style="width: 260px;" />
+          <select id="prev-status-filter" class="form-control">
+            <option value="all">All Statuses</option>
+            <option value="valid">Valid Only</option>
+            <option value="review">Needs Review</option>
+            <option value="failed">Failed</option>
+          </select>
+        </div>
+        <div class="toolbar-group" id="prev-validation-badges"></div>
+      </div>
+
+      <div class="column-toggles" id="prev-column-toggles"></div>
+
+      <div class="table-wrap">
+        <table class="data-table" id="preview-table">
+          <thead id="preview-thead"></thead>
+          <tbody id="preview-tbody">
+            <tr>
+              <td colspan="9" style="text-align:center; padding: 30px; color: var(--text-muted);">
+                Upload and process a bank statement PDF to preview transactions here.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pagination">
+        <span id="prev-page-info">Showing 0 of 0 transactions</span>
+        <div class="toolbar-group">
+          <select id="prev-page-size" class="form-control" style="padding: 4px 8px;">
+            <option value="all" selected>All transactions</option>
+            <option value="25">25 / page</option>
+            <option value="50">50 / page</option>
+            <option value="100">100 / page</option>
+          </select>
+          <button class="btn btn-secondary btn-sm" id="btn-prev-page">← Previous</button>
+          <button class="btn btn-secondary btn-sm" id="btn-next-page">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

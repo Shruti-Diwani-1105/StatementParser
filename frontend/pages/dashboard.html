@@ -1,0 +1,74 @@
+<section id="view-dashboard" class="view-panel active">
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <span class="kpi-label">Total PDFs Processed</span>
+      <span class="kpi-value" id="kpi-total-pdfs">0</span>
+      <span class="kpi-sub">Local statement files</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Transactions Extracted</span>
+      <span class="kpi-value" id="kpi-total-txns">0</span>
+      <span class="kpi-sub">Normalized single-line entries</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Successful Conversions</span>
+      <span class="kpi-value" id="kpi-success" style="color: var(--success);">0</span>
+      <span class="kpi-sub">Ready or exported</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Failed Conversions</span>
+      <span class="kpi-value" id="kpi-failed" style="color: var(--danger);">0</span>
+      <span class="kpi-sub">Encrypted or unreadable files</span>
+    </div>
+  </div>
+
+  <div class="dashboard-grid">
+    <div class="card">
+      <div class="card-header">
+        <h2>Recent Conversion History</h2>
+        <div class="toolbar-group">
+          <button class="btn btn-danger-outline btn-sm" id="btn-dashboard-clear-history" disabled>Clear All</button>
+          <button class="btn btn-secondary btn-sm" id="btn-refresh-dashboard">Refresh</button>
+          <button class="btn btn-primary btn-sm" id="btn-quick-upload">+ Quick Upload</button>
+        </div>
+      </div>
+      <div class="card-body" style="padding: 0;">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>File Name</th>
+                <th>Detected Bank</th>
+                <th>Type</th>
+                <th>Txns</th>
+                <th>Status</th>
+                <th>Processed At</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="history-table-body">
+              <tr>
+                <td colspan="7" style="text-align:center; padding: 28px; color: var(--text-muted);">
+                  No conversions yet. Click Quick Upload to convert your first bank statement PDF.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>Supported Banks</h2>
+        <span class="badge badge-info" id="supported-banks-count">17 Formats</span>
+      </div>
+      <div class="card-body">
+        <p style="font-size: 12.5px; color: var(--text-secondary); margin-bottom: 14px;">
+          Automatic multi-signal detection across digital, scanned, and hybrid statements. Unknown formats fall back to the Generic Parser.
+        </p>
+        <div class="bank-chip-grid" id="supported-banks-grid"></div>
+      </div>
+    </div>
+  </div>
+</section>
