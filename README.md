@@ -7,7 +7,6 @@ A cross-platform (Windows & macOS) local desktop application built with **Python
 ## Direct Download (Windows)
 
 - **[Download StatementParser Setup (v1.0.0)](https://github.com/Shruti-Diwani-1105/StatementParser/releases/latest/download/StatementParser_Setup_1.0.0.exe)** — Windows installer (`StatementParser_Setup_1.0.0.exe`)
-- View all releases on the [Releases page](https://github.com/Shruti-Diwani-1105/StatementParser/releases)
 
 > **Note:** For scanned or image-based PDFs (OCR), install [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki) (`C:\Program Files\Tesseract-OCR\tesseract.exe`). Digital PDFs work out of the box.
 
